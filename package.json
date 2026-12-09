@@ -1,0 +1,26 @@
+{
+  "name": "@local/dsh-session-auto-rebuild",
+  "version": "1.0.1",
+  "description": "Automatically start a fresh DSH session and continue when a relay reports session_turn_limit_exceeded.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "engine.js", "core.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dependencies": { "zod": "4.6.6" },
+  "scripts": { "test": "node --test --test-isolation=none tests/*.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-workspace"]
+    }
+  }
+}

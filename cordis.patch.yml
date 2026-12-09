@@ -1,0 +1,8 @@
+- insert:
+    - id: local-session-auto-rebuild
+      name: '@local/dsh-session-auto-rebuild'
+      config:
+        enabled: true
+        providers: []
+        maxConsecutiveRebuilds: 2
+        contextMaxChars: 48000

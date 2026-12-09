@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Continue after turn limit",
+    "description": "When a relay reports session_turn_limit_exceeded or an explicit model-turn limit, start a fresh session with a bounded text handoff and continue. Preserve the working directory, agent preset, model, reasoning effort and permissions. Keep the original session, and navigate only while it is being viewed. No summarization request to the blocked relay is required. Stop after repeated immediate failures. Provider filters and handoff size are configurable."
+  }
+}

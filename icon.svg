@@ -1,0 +1,6 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 9h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-9l-5 4v-4a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3Z" fill="url(#session-rebuild-bubble)"/>
+  <path d="M22.3 14.4A5.2 5.2 0 1 0 23 19" stroke="white" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="m19.7 14.6 3.2.2.2-3.2" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs><linearGradient id="session-rebuild-bubble" x1="8" y1="9" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#74ACE9"/><stop offset="1" stop-color="#5863CF"/></linearGradient></defs>
+</svg>
